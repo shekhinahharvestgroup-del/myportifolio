@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+.container{
+    text-align: center;
+    align-items: center;
+    padding: 1rem;
+}
