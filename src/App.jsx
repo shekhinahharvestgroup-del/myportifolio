@@ -6,6 +6,7 @@ const App = () => {
       <Navbar>
  
       </Navbar>
+      this is navbar
     </div>
   )
 }
